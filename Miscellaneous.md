@@ -1,3 +1,3 @@
-partial
-
-visualize
+** ### Utility functions in darknet
+ * partial
+ * visualize
