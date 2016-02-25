@@ -1,4 +1,4 @@
-# darknet on μB.
+# darknet on μB
 Welcome to the wiki for interfacing darknet CNN framework microboone.
 ## Pages
 0. [Overview](https://github.com/drinkingkazu/darknet/wiki/Overview)
