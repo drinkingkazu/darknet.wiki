@@ -1,8 +1,6 @@
 # darknet on μB.
 Welcome to the wiki for interfacing darknet CNN framework microboone.
 ## Pages
-* One
-* Two
-* Three
-* Four
-* Five
+* Classify
+* Detection
+* Miscellaneous
