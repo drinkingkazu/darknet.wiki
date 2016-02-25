@@ -5,4 +5,3 @@ Welcome to the wiki for interfacing darknet CNN framework microboone.
 * Detection
 * Miscellaneous
 
-[[imgs/pizero_detected.png]]
