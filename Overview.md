@@ -1,4 +1,4 @@
-Darkness is an "open source neural network framework written in C and CUDA. It is fast, easy to install, and supports CPU and GPU computation" developed by Joseph Redmon @ U. Washington.
+Darkness is an "open source neural network framework written in C and CUDA. It is fast, easy to install, and supports CPU and GPU computation" developed by [Joseph Redmon](http://pjreddie.com/static/Redmon%20Resume.pdf) @ [U. Washington](http://www.washington.edu).
 
 ***
 
@@ -10,4 +10,3 @@ Darkness is an "open source neural network framework written in C and CUDA. It i
  * Vic is using a GTX660 with 2GB of DDR5 @ 6008 MHz memory clock with 960 CUDA core @ 1046 MHz. You should plan to use a card with 2GB or larger of memory or you will most likely be unable to run the __smaller__ models fast. 6GB or larger will allow for training the deeper networks.
 * **???**
  
-
