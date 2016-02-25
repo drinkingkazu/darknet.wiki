@@ -1,1 +1,4 @@
-Welcome to the darknet wiki!
+Welcome to the darknet on uB wiki.
+
+Pages
+***
