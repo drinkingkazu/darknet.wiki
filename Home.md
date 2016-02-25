@@ -1,5 +1,5 @@
 # darknet on μB
-Welcome to the wiki for interfacing darknet CNN framework microboone.
+Welcome to the wiki for interfacing darknet CNN framework with microboone data.
 ## Pages
 0. [Overview](https://github.com/drinkingkazu/darknet/wiki/Overview)
 1. [Classify](https://github.com/drinkingkazu/darknet/wiki/Classify)
