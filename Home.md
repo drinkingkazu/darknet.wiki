@@ -4,3 +4,5 @@ Welcome to the wiki for interfacing darknet CNN framework microboone.
 * Classify
 * Detection
 * Miscellaneous
+
+[[imgs/pizero_detected.png]]
