@@ -10,7 +10,9 @@ The darknet framework provides a classifier interface called **imagenet** ( `./d
 * darknet.cfg
  * 7 convolutional layers with comparable accuracy to AlexNet
  * Train **this** model and use **yolo-tiny** for the detection layer. Before that you have to remove a few of the final layers with the partial command.
+
 * extraction.cfg
+ * The full YOLO classification model before training detection layers
 
 
 ### How
