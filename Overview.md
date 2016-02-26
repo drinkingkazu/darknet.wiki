@@ -1,4 +1,4 @@
-Darkness is an "open source neural network framework written in C and CUDA. It is fast, easy to install, and supports CPU and GPU computation" developed by [Joseph Redmon](http://pjreddie.com/static/Redmon%20Resume.pdf) @ [U. Washington](http://www.washington.edu).
+Darknet is an "open source neural network framework written in C and CUDA. It is fast, easy to install, and supports CPU and GPU computation" developed by [Joseph Redmon](http://pjreddie.com/static/Redmon%20Resume.pdf) @ [U. Washington](http://www.washington.edu).
 
 ***
 
