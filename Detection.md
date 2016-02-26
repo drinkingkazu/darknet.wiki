@@ -5,7 +5,7 @@
 
 
 ###How
-There are 3 models used to train segmentation with the input either pre-trained weights from the classifier (imagenet) stage or (possibly) from scratch. How to convert the pre-trained weights? See [Miscellaneous page](https://github.com/drinkingkazu/darknet/wiki/Miscellaneous)
+There are 3 models used to train segmentation with the input either pre-trained weights from the classifier (imagenet) stage or (possibly) from scratch. How to convert the pre-trained weights from the classifier? See [Miscellaneous page](https://github.com/drinkingkazu/darknet/wiki/Miscellaneous)
 
 * yolo.cfg
  * The model used in the paper.
