@@ -15,14 +15,14 @@ There are 3 models used to train segmentation with the input either with pre-tra
 
 `C` = number of classes, you tell it
 
-* yolo.cfg
+* `yolo.cfg`
  * The model used in the paper.
  * N layers
  * 20 class detection
-* yolo-small.cfg
+* `yolo-small.cfg`
  * Smaller model that would actually fit in 2GB GPU, another fully connected layer at the end of the chain?
  * N Layers
  * 20 class detection
-* yolo-tiny.cfg
+* `yolo-tiny.cfg`
  * Detection layers added on to darknet.cfg classifier.
  * Only one I've seen successfull with smaller number of classes both imagenet and uB MC.
