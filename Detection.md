@@ -4,16 +4,16 @@
 
 
 ###How
-There are 3 models used to train segmentation with the input either with pre-trained weights from the classifier (imagenet) stage or (possibly) from scratch. How to convert the pre-trained weights from the classifier? See [Miscellaneous page](https://github.com/drinkingkazu/darknet/wiki/Miscellaneous). You will have to change the output of the last fully connected layer as prescribed by the paper. Calculate, `output=SxS(5xB + N classes).`
+There are 3 models used to train segmentation with the input either with pre-trained weights from the classifier (imagenet) stage or (possibly) from scratch. How to convert the pre-trained weights from the classifier? See [Miscellaneous page](https://github.com/drinkingkazu/darknet/wiki/Miscellaneous). You will have to change the output of the last fully connected layer as prescribed by the paper. Calculate, `output=SxS(5xB + N classes)`
 
 
 ``Our system models detection as a regression problem. It divides the image into an even grid and simultaneously predicts bounding boxes, confidence in those boxes, and class probabilities. These predictions are encoded as an SxSx(Bx5+C) tensor``
 
-S = number of divisions, use 7
+`S` = number of divisions, use 7
 
-B = number of bounding boxes, use 2
+`B` = number of bounding boxes, use 2
 
-C = number of classes, you tell it
+`C` = number of classes, you tell it
 
 * yolo.cfg
  * The model used in the paper.
