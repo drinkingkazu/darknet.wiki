@@ -35,7 +35,7 @@ Detection Avg IOU: 0.427157, Pos Cat: 0.255678, All Cat: 0.219324, Pos Obj: 0.06
 Detection Avg IOU: 0.427347, Pos Cat: 0.178444, All Cat: 0.198101, Pos Obj: 0.022968, Any Obj: 0.010002, count: 15
 Detection Avg IOU: 0.427479, Pos Cat: 0.198775, All Cat: 0.223620, Pos Obj: 0.037292, Any Obj: 0.010949, count: 14`
 
-###The output means...
+###The output means
 First line is (I think?) the first image loaded in the mini batch.
 
 * **IOU** is intersection over union it's a measure of how much true box and predicted box overlap and is used (i think) in the cost function for YOLO detection layer
