@@ -1,4 +1,4 @@
- 5 + C) tensor."###What 
+###What 
 * [The YOLO paper](http://arxiv.org/abs/1506.02640)
 * Can not explain better than [Joseph's documentation](http://pjreddie.com/darknet/yolo/)
 
