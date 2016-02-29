@@ -38,7 +38,7 @@ Detection Avg IOU: 0.427479, Pos Cat: 0.198775, All Cat: 0.223620, Pos Obj: 0.03
 ###The output means
 First line is the first image loaded in the mini batch `0/64`
 
-* **IOU** is intersection over union it's a measure of how much true box and predicted box overlap and is used (i think) in the cost function for YOLO detection layer
+* **IOU** is intersection over union it's a measure of how much true _labeled_ box and _predicted_ box overlap and is used (I think) in the cost function for YOLO detection layer
 * **Pos Cat** has something to do with how well category is predicted, I notice it can be negative. Is an input into the cost function
 * **All Cat** is similar to above
 * **Pos Obj** ?
