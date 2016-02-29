@@ -27,3 +27,20 @@ There are 3 models used to train segmentation with the input either with pre-tra
 * `yolo-tiny.cfg`
  * Detection layers added on to darknet.cfg classifier.
  * Only one I've seen successfull with smaller number of classes both imagenet and uB MC.
+
+###stdout
+`0/64 /mnt/data1/larbys_detect/JPEGImages/eminus006195.JPEG
+Detection Avg IOU: 0.438174, Pos Cat: 0.217203, All Cat: 0.220533, Pos Obj: -0.020125, Any Obj: 0.010999, count: 14
+Detection Avg IOU: 0.427157, Pos Cat: 0.255678, All Cat: 0.219324, Pos Obj: 0.064302, Any Obj: 0.012997, count: 15
+Detection Avg IOU: 0.427347, Pos Cat: 0.178444, All Cat: 0.198101, Pos Obj: 0.022968, Any Obj: 0.010002, count: 15
+Detection Avg IOU: 0.427479, Pos Cat: 0.198775, All Cat: 0.223620, Pos Obj: 0.037292, Any Obj: 0.010949, count: 14`
+
+###The output means...
+First line is (I think?) the first image loaded in the mini batch.
+
+* **IOU** is intersection over union it's a measure of how much true box and predicted box overlap and is used (i think) in the cost function for YOLO detection layer
+* **Pos Cat** has something to do with how well category is predicted, I notice it can be negative. Is an input into the cost function
+* **All Cat** is similar to above
+* **Pos Obj** ?
+* **Any Obj** ?
+* **count:** number of images in mini batch...
